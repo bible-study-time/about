@@ -1,1 +1,1 @@
-No data collected
+Bible Study Time keeps your data on your device. If you turn on Google Drive sync, the app stores its sync files in a hidden folder of your own Google Drive that only this app can see. It reads and writes nothing else in your Drive. No data is sent to the app's author or anyone else, and nothing is collected or shared.
